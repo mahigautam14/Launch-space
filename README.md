@@ -1,8 +1,8 @@
-# DeployHub
+# LaunchSpace
 
 A serverless cloud deployment platform that deploys any public GitHub repository to a live URL in minutes — no configuration required.
 
-Paste a GitHub repo URL → DeployHub spins up an EC2 instance, auto-detects your stack, builds a Docker container, and gives you a live URL with real-time logs.
+Paste a GitHub repo URL → LaunchSpace spins up an EC2 instance, auto-detects your stack, builds a Docker container, and gives you a live URL with real-time logs.
 
 ---
 
@@ -118,7 +118,7 @@ User pastes GitHub URL
 ## Project Structure
 
 ```
-DeployHub/
+LaunchSpace/
 ├── UI/                          ← React + Vite frontend
 │   ├── src/
 │   │   ├── components/
@@ -181,7 +181,7 @@ EC2 gives full control over the build environment — Docker-in-Docker issues ar
 SSM requires zero additional agent setup on Ubuntu AMIs and gives direct command execution — simpler than streaming CloudWatch log groups and faster to implement.
 
 **Why auto-generated Dockerfiles?**
-Most tutorial/portfolio repos don't include Dockerfiles. Auto-detection makes DeployHub useful for real repos without any configuration from the user.
+Most tutorial/portfolio repos don't include Dockerfiles. Auto-detection makes LaunchSpace useful for real repos without any configuration from the user.
 
 **Why 1-hour auto-termination?**
 Keeps AWS costs near zero — each deployment costs ~$0.01 on t3.micro. No orphaned instances, no surprise bills.
